@@ -3068,7 +3068,6 @@ pip install openai
 | `أوبناي_باجيناتيون_تزامن_كونفيرساتيون_كورسور_باج_يملك_التالي_باج` | `openai.pagination.SyncConversationCursorPage.has_next_page` | دالة |
 | `أوبناي_باجيناتيون_كورسور_باج_عنصر` | `openai.pagination.CursorPageItem` | دالة |
 | `أوبناي_باد_ريكويست_خطأ` | `openai.BadRequestError` | دالة |
-| `أوبناي_بروفيديرس_بيدروك_بيدروك` | `openai.providers.bedrock.bedrock` | دالة |
 | `أوبناي_بيدروك_افتح_AI` | `openai.BedrockOpenAI` | دالة |
 | `أوبناي_بيدروك_افتح_AI_انسخ` | `openai.BedrockOpenAI.copy` | دالة |
 | `أوبناي_بيدروك_افتح_AI_ويث_خيارات` | `openai.BedrockOpenAI.with_options` | دالة |
